@@ -1,5 +1,3 @@
-# Quiz Git - QCM Complet
-
 ## 🎯 Instructions
 Ce quiz contient 35 questions QCM sur Git, organisées par domaines et niveaux de difficulté. Choisissez la meilleure réponse pour chaque question.
 
